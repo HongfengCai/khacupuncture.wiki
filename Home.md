@@ -1,5 +1,4 @@
-This is Web 1 Group project Wike page.
-member: Kyle, Hong, Hua
+
 
 ### What is the business problem or opportunity?
 ### What do users of the site want to achieve?
