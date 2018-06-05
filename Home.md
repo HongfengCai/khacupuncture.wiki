@@ -16,7 +16,7 @@
 <dl>What decisions did you make about layout and navigation?</dl>
 <dd></dd>
 
-#To do list:
+# To do list:
 1. Design the overall layout style. (Kyle)
 2. Organize website content, including text, pictures, and multimedia. (Hua)
 3. Start coding follows task assignment. 
