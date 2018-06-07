@@ -22,7 +22,7 @@ Today, we have a short meeting in the D312 room. We discussed a brief presentati
 * What technique is chosen to solve 
 ##
 And also we create an online google slides to make.
-The Address is https://docs.google.com/presentation/d/1hKaTD8i_fAgfXl6MSmujO4U2OGXccLYkhkZHQw_B-7Q/edit?usp=sharing
+The Address is: https://docs.google.com/presentation/d/1hKaTD8i_fAgfXl6MSmujO4U2OGXccLYkhkZHQw_B-7Q/edit?usp=sharing
 
 2018/06/07
 ***
