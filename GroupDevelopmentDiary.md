@@ -26,4 +26,6 @@ The Address is: https://docs.google.com/presentation/d/1hKaTD8i_fAgfXl6MSmujO4U2
 
 2018/06/07
 ***
-Today on the class, we have do presentation simply introduction about our website. After that, Kyle and Hong will work with tougher to design and coding the website. Hong has been prepare some relative content, also Kyle has a lot of idea for how to design layout, page framework and so on. I will do some research for how use Jekyll to present the final information and whole website in the weekend.
+Today on the class, we have do presentation simply introduction about our website. After that, Kyle and Hong will work with tougher to design and coding the website. Hong has been prepare some relative content, also Kyle has a lot of idea for how to design layout, page framework and so on. I will do some research for how use Jekyll to present the final information and whole website in the weekend.<br />
+2018/06/08
+***
