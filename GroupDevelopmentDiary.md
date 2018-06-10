@@ -31,3 +31,17 @@ Today on the class, we have to do presentation simply introduction about our web
 2018/06/08
 ***
 I had said that it is really hard to build the local development environment of Jekyll under the Windows 10. Especially when we learned Checkpoint 3. This time, because we do group working and I need in charge to the Jekyll relative things. So last night, I had back up my laptop all date before, and try to install Ubuntu 18.04 which is the latest version. I have experienced a lot worse things. such as USB ISO image file not correct, and the server version is not fit my laptop. anyway, in the final, the result is good, I have successfully installed Desktop version. <br />
+I have installed visual studio code, Google Chrome browser, Notepad plus. After that install Jekyll: all process just do under the bash. The command I list below:<br />
+```bash
+sudo apt install build-essential
+sudo apt install ruby-full
+sudo apt install rubygems
+sudo gem  update   --system
+sudo sudo apt-get install -y nodejs
+sudo apt install python
+sudo gem install jekyll
+sudo jekyll   --version
+jekyll serve
+```
+finished all step above. I clone our group GitHub repo to local. And access http://127.0.0.1:4000<br />
+all working correctly.
