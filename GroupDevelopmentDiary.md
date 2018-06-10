@@ -47,5 +47,5 @@ finished all step above. I clone our group GitHub repo to local. And access http
 all working correctly.<br />
 After that I have build base Jekyll construct for our group project. Now we just waiting the first time to merge with all group members.<br />
 
-2018/06/08
+2018/06/10
 ***
