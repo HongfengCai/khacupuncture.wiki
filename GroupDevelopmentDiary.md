@@ -44,4 +44,8 @@ sudo jekyll   --version
 jekyll serve
 ```
 finished all step above. I clone our group GitHub repo to local. And access http://127.0.0.1:4000<br />
-all working correctly.
+all working correctly.<br />
+After that I have build base Jekyll construct for our group project. Now we just waiting the first time to merge with all group members.<br />
+
+2018/06/08
+***
