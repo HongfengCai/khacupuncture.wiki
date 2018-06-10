@@ -12,21 +12,22 @@ Today, we have a short meeting in the D312 room. We discussed a brief presentati
 ### Hong is going to introduce three question:
 * what is acupuncture?
 * why did we choose this topic?
-* what is the purpose?(for public or individual)
+* what is the purpose? (for public or individual)
 ### Kyle is going to present about color scheme and global layout
 * Color use scheme
 * Preliminary ideas for layout
 ### Hua will talk how to present information dynamically.
-* How present information
+* How to present information
 * why need dynamic
 * What technique is chosen to solve 
 ##
-And also we create an online google slides to make.
+And also we create an online google slide to make.
 The Address is: https://docs.google.com/presentation/d/1hKaTD8i_fAgfXl6MSmujO4U2OGXccLYkhkZHQw_B-7Q/edit?usp=sharing
 
 2018/06/07
 ***
-Today on the class, we have do presentation simply introduction about our website. After that, Kyle and Hong will work with tougher to design and coding the website. Hong has been prepare some relative content, also Kyle has a lot of idea for how to design layout, page framework and so on. I will do some research for how use Jekyll to present the final information and whole website in the weekend.<br />
+Today on the class, we have to do presentation simply introduction about our website. After that, Kyle and Hong will work with tougher to design and coding the website. Hong has been prepared some relative content, also Kyle has a lot of idea for how to design layout, page framework and so on. I will do some research for how to use Jekyll to present the final information and whole website in the weekend.<br />
 
 2018/06/08
 ***
+I had said that it is really hard to build the local development environment of Jekyll under the Windows 10. Especially when we learned Checkpoint 3. This time, because we do group working and I need in charge to the Jekyll relative things. So last night, I had back up my laptop all date before, and try to install Ubuntu 18.04 which is the latest version. I have experienced a lot worse things. such as USB ISO image file not correct, and the server version is not fit my laptop. anyway, in the final, the result is good, I have successfully installed Desktop version. <br />
