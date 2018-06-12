@@ -49,3 +49,5 @@ After that I have build base Jekyll construct for our group project. Now we just
 
 2018/06/10
 ***
+
+things can be edited locally with the use of git and on this account
