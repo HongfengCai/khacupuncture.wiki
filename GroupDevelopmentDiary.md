@@ -50,4 +50,9 @@ After that I have build base Jekyll construct for our group project. Now we just
 2018/06/10
 ***
 
-things can be edited locally with the use of git and on this account
+things can be edited locally with the use of git and on this account(A test edit by Kyle)
+
+Today on the class, we have made meeting again. Hong put the some stuff which is a set of page includes HTML and CSS contents. We have further consulted on the next division of working. Kyle will do separate a set of pages to Jekyll includes page such as head, nav, foot and so on. And I will write content to markdown file to present contents. We decided to follow the branching conventions. 
+
+2018/06/12
+***
