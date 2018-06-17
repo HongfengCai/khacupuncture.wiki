@@ -37,7 +37,25 @@ The goals of our presentation should have simple, clear and informative characte
 At the beginning, i felt it is difficult in finding the ideal layout and navigation. 
 So i looked around many examples, then i decided to use an example using bootstrap. 
 
-For git study: 
+17/06/2018
+1.	What is the business problem/opportunity?
+The problem is we have no enough education for holistic alternative medicine in this country. 
+For example, we can use moxa to turn breech babies and over prescribed antidepressant drugs which is unnecessary. 
+
+2.	What do the users want to achieve?
+To gain and acknowledge acupuncture that could help people increase their general health well being through a structured, positive, and professional holistic natural medicine program that enables them to develop long-term, meaningful health quality life.
+3.	How does the experience design reflect the business problem/user expectations?
+As an acupuncturist I have some real business problems. To Build website is a good way of marketing, and in fact we live in a fulfilled computerized and social media environment. 
+Young people get used to seek answers from internet. 
+
+4.	What decisions did you make about style?
+It was hard to find the right style. After I spent some time in looking at some real websites,
+I used a bootstrap example for this website layout style. 
+
+5.	What decisions did you make about the layout and navigation? 
+The background colour idea is from Aemon. 
+The whole idea is to build a modern and professional and user- friendly web site. 
+
 
 
  
